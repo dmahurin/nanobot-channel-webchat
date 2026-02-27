@@ -1,0 +1,12 @@
+[project]
+name = "nanobot-channel-webchat"
+version = "0.1.0"
+description = "WebChat channel plugin for nanobot"
+dependencies = ["flask[async]"]
+
+[project.entry-points."nanobot.channels"]
+webchat = "nanobot_channel_webchat:WebChatChannel"
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
